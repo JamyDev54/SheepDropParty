@@ -1,0 +1,66 @@
+enabled: true
+
+warzone:
+  world: "fromage"
+  min-x: -200
+  max-x: 200
+  min-y: 70
+  max-y: 90
+  min-z: -200
+  max-z: 200
+
+event:
+  find-phase-seconds: 60
+  reward-phase-seconds: 120
+  reward-interval-seconds: 3
+  reward-popup-radius: 30
+  auto-start-interval-seconds: -1 # -1 = lancement uniquement par commande
+  villager-scale: 1.2
+  random-look:
+    enabled: true
+    min-yaw: 0
+    max-yaw: 360
+    min-pitch: -20
+    max-pitch: 20
+
+messages:
+  prefix: "§d[DropParty] §r"
+  start-broadcast:
+    - "§6§m------------------------------"
+    - "§d🤡 Drop Party lancé !"
+    - "§fKrusty est apparu en warzone."
+    - "§fMonde: §e{world} §7| §fX: §e{x} §7Y: §e{y} §7Z: §e{z}"
+    - "§fVous avez §e{findTime}s §fpour le trouver !"
+    - "§6§m------------------------------"
+  reward-phase-start:
+    - "§d🤡 Krusty devient incontrôlable et distribue des récompenses !"
+    - "§fDurée: §e{rewardTime}s §7| §fIntervalle: §e{interval}s"
+  reward-drop: "§a+ §fKrusty a fait tomber des items au sol !"
+  end-broadcast:
+    - "§6§m------------------------------"
+    - "§d🤡 Fin du Drop Party, Krusty retourne au cirque."
+    - "§6§m------------------------------"
+  already-running: "§cUn Drop Party est déjà en cours."
+  no-running: "§cAucun Drop Party en cours."
+  started-manual: "§aDrop Party lancé manuellement."
+  stopped: "§eDrop Party arrêté."
+  reloaded: "§aConfiguration SheepDropParty rechargée."
+  status-running-find: "§aDrop Party en cours §7- §fPhase recherche (§e{time}s§f)."
+  status-running-reward: "§aDrop Party en cours §7- §fPhase récompenses (§e{time}s§f), toutes les §e{interval}s§f."
+  status-idle: "§eAucun Drop Party actif."
+  usage: "§cUsage: /sheepdropparty <start|stop|reload|status>"
+
+rewards:
+  drops:
+    - item: "diamond"
+      min: 1
+      max: 3
+      chance: 100
+    - item: "gold_ingot"
+      min: 2
+      max: 6
+      chance: 100
+    - item: "emerald"
+      min: 1
+      max: 2
+      chance: 40

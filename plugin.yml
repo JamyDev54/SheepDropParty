@@ -1,0 +1,16 @@
+name: SheepDropParty
+main: SheepDropParty\Main
+version: 1.0.0
+api: 5.0.0
+author: MatthieuPN
+
+commands:
+  sheepdropparty:
+    description: Gérer l'événement Drop Party
+    usage: "/sheepdropparty <start|stop|reload|status>"
+    aliases: ["dropparty", "sdp"]
+    permission: sheepdropparty.command.admin
+
+permissions:
+  sheepdropparty.command.admin:
+    default: op
